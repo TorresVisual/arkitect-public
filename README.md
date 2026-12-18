@@ -81,6 +81,17 @@ Handles the repetitive, config-heavy side of ARK so you can focus on playing.
 2. Download **ArkitectSetup-vX.Y.Z.exe**
 3. Run it — installs to your local user folder, no admin rights needed
 
+### New version (2.x)
+
+The new Arkitect is a separate install and does not replace the old one.
+
+1. On the [Releases](../../releases) page, open the newest release named **Arkitect 2.x** and download **ArkitectApp-win-Setup.exe**
+2. Run it. Windows may warn that the publisher is unknown, because the installer is not code-signed: choose **More info**, then **Run anyway**
+3. Start it from the **Start menu**. The desktop shortcut still starts the old version
+4. You install by hand only once; after that the app downloads updates itself and applies them on the next start
+
+Your settings and save backups from the old version are imported on the first start.
+
 > **Windows 10 / 11 only.** ARK: Survival Evolved (Steam) required for game-path features.
 
 ---
