@@ -1,4 +1,6 @@
-# ⚡ Arkitect
+<p align="center"><img src="assets/logo.png" alt="Arkitect" width="160"></p>
+
+<h1 align="center">Arkitect</h1>
 
 **The companion app for ARK: Survival Evolved.**  
 Handles the repetitive, config-heavy side of ARK so you can focus on playing.
