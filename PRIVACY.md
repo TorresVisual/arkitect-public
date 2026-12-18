@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Last updated: 2026-08-01**
+**Last updated: 2026-12-18**
 
-This policy covers Arkitect (the desktop app) and the Arkitect Pro purchase/activation flow. It does not cover ARK: Survival Evolved itself, Steam, Discord, or Ko-fi — each of those has its own privacy policy, linked below.
+This policy covers Arkitect (the desktop app). It does not cover ARK: Survival Evolved itself, Steam, Discord, GitHub, or the ARK wiki — each of those has its own privacy policy.
 
 ## Who we are
 
@@ -10,59 +10,31 @@ Arkitect is developed by an independent small developer team ("we", "us"). Conta
 
 ## What we collect
 
-**If you never buy Pro or link Discord:** nothing leaves your computer. Arkitect's free features (macros, INI presets, crosshair, etc.) run entirely locally and store their settings in a local JSON file on your machine. We do not collect telemetry from the free app.
+**Nothing.** Arkitect has no account system and no server of ours. We do not collect telemetry or usage data. Your settings, profiles, line list, cave routes and save backups are stored in files on your own computer and are not sent to us.
 
-**If you buy Arkitect Pro on Ko-fi:**
-- The email address you used to check out (from the Ko-fi payment notification), so we can send you a license key.
-- The purchase/transaction ID, to prevent duplicate key issuance if Ko-fi resends the same notification.
-- The license key itself and whether it has been sent/activated.
+## What the app sends to other services
 
-**If you link your Discord account (required to activate Pro):**
-- Your Discord user ID and username, obtained via Discord's OAuth login — used only to bind your Pro license to your Discord identity and to check Pro status on app startup.
-- We do not receive or store your Discord password, email, or message content.
+Some features talk to third parties directly from your computer. We don't receive any of this.
 
-We do not collect payment details (card numbers, etc.) ourselves — Ko-fi processes payment and never shares full payment details with us.
+- **Updates (GitHub):** the app checks the releases of this repository for a newer version and downloads it. GitHub sees your IP address, as with any download.
+- **Discord login (optional):** if you log in, the app uses Discord's OAuth login with the `identify` and `guilds` permissions to show your username, avatar and servers. We never see your Discord password. The login tokens are kept on your computer, encrypted for your Windows user, and removed when you log out.
+- **Discord status (optional):** if Discord is running, the app shows "Playing Arkitect" and the page you have open through Discord's local connection.
+- **Discord channels:** Notifier Scanner and Tribe Log read the channels you choose in a Discord page on your computer, using your own login, to show alerts.
+- **Steam Workshop:** Workshop Mods asks Steam's public web API for the details of the mods you have installed.
+- **ARK Wiki:** the ARK Wiki page loads ark.wiki.gg inside the app.
 
-## Why we process this data
+## Earlier Arkitect Pro purchases
 
-- To deliver the product you paid for (send/validate a license key) — performance of the purchase contract.
-- To prevent fraud/abuse (duplicate key claims, shared/leaked keys) — legitimate interest.
-- To provide support when you email us about a license issue.
-
-## Where it's stored
-
-- License/binding records (key, Discord ID, purchase email, transaction ID, timestamps) are stored in a Turso (libSQL) database operated for this app.
-- Transactional emails (sending you your key) are delivered via Brevo.
-- Ko-fi and Discord each independently process and store data under their own privacy policies:
-  - [Ko-fi Privacy Policy](https://more.ko-fi.com/privacy-policy)
-  - [Discord Privacy Policy](https://discord.com/privacy)
-
-Some of these providers may process data outside your country, including in the United States, under their own standard safeguards (e.g. the EU–US Data Privacy Framework where applicable).
-
-## How long we keep it
-
-We keep purchase and license-binding records for as long as your license is active plus a reasonable period for support and fraud-prevention purposes, and as needed to meet our own accounting/tax record-keeping obligations. You can ask us to delete your data at any time (see below) — this deactivates your license.
+Earlier versions (1.x) sold Arkitect Pro through Ko-fi and activated it with a Discord account. Records from those purchases (purchase email, transaction ID, license key, Discord ID) were kept in a database we operate, and emails were sent through Brevo. The current app doesn't use them. We keep them only as needed for accounting and tax record-keeping and for support, and you can ask us to delete them at any time by emailing us.
 
 ## Your rights
 
-If you're in the EU/EEA/UK (or a jurisdiction with similar protections), you have the right to:
-- Access the personal data we hold about you
-- Correct inaccurate data
-- Request deletion ("right to be forgotten")
-- Restrict or object to processing
-- Receive your data in a portable format
-- Lodge a complaint with your local data protection authority
-
-To exercise any of these, email **arkitect.pro.app@gmail.com**. We'll respond within a reasonable time and may need to verify your identity (e.g. via the Discord account or purchase email on file) before acting on the request.
+If you're in the EU/EEA/UK (or a jurisdiction with similar protections), you have the right to access, correct or delete the personal data we hold about you, to restrict or object to processing, to receive it in a portable format, and to complain to your local data protection authority. To exercise any of these, email **arkitect.pro.app@gmail.com**. We may need to verify your identity (e.g. through the purchase email on file) before acting.
 
 ## Children
 
-Arkitect Pro's activation flow requires a Discord account, and Discord itself requires users to meet its own minimum age requirement (13, or higher in some countries). We do not knowingly collect data from anyone below that threshold.
-
-## Security
-
-License data is stored in a managed database with restricted access; the HMAC secret used to validate keys is never bundled in the app or committed to source control. No system is perfectly secure, and we can't guarantee absolute protection against all attacks.
+The Discord features need a Discord account, and Discord requires users to meet its own minimum age (13, or higher in some countries). We do not knowingly collect data from anyone below that threshold.
 
 ## Changes to this policy
 
-We may update this policy as the app changes. Material changes will be reflected in the "Last updated" date above; check back periodically.
+We may update this policy as the app changes. Material changes will be reflected in the "Last updated" date above.
