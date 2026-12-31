@@ -44,3 +44,7 @@ The three `starter-*` entries are built-in examples provided by Arkitect, not su
 ```
 
 `kind` is `theme`, `skin` (a one-item version 1 Studio library), or `ini` (only `ids` and `values`). Prefer the app's submission generator instead of writing data by hand. Catalogs are limited to 500 entries / 1 MiB, entries to 64 KiB. No service credentials are needed in the app.
+
+## Complete skin collections (newer Arkitect versions)
+
+Users can capture applied colors in **Custom Skin Studio → Skin Collections → Capture all applied skins**, review omissions, save, and choose **Share to Workshop**. The resulting single submission has `kind: "collection"` and `data` containing a portable loadout (`name`, `skins`, optional `outfit`). Review the entire collection in Arkitect before approval. No image files, private paths or game packages are allowed. Add approved collection entries to `workshop/collections.json`, not `catalog.json`; older clients continue to read the original catalog. Collection entries are limited to 256 KiB and 100 skins, and their catalog uses version 1. IDs must be unique across both catalogs. Importing only saves a local collection; applying it is a separate user action.
