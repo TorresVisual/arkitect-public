@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "starter-midnight-teal",
+      "kind": "theme",
+      "title": "Midnight Teal",
+      "author": "Arkitect",
+      "description": "Starter design: dark navy surfaces with a teal accent.",
+      "data": { "name": "Midnight Teal", "color": "#2dd4bf", "background": "#0c1420", "sidebar": "#111e2c", "foreground": "#e6f4f4" }
+    },
+    {
+      "id": "starter-copper-steel",
+      "kind": "skin",
+      "title": "Copper & Steel",
+      "author": "Arkitect",
+      "description": "Starter color palette for the Skin Studio.",
+      "data": { "version": 1, "palettes": [{ "name": "Copper & Steel", "colors": { "color": "#b87333", "accent": "#34414e", "highlight": "#e3d6c6", "neonColor": "#ffc86a" } }], "outfits": [], "sets": [], "skins": [] }
+    },
+    {
+      "id": "starter-fps-cap",
+      "kind": "ini",
+      "title": "120 FPS Cap",
+      "author": "Arkitect",
+      "description": "Starter INI Builder preset containing only a 120 FPS limit. Review the preset before applying it.",
+      "data": { "ids": ["max_fps"], "values": { "max_fps": 120 } }
+    }
+  ]
+}
