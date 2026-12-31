@@ -7,7 +7,7 @@ The public catalog is `workshop/catalog.json` on the `main` branch of `TorresVis
 1. Save a color design in Skin Studio, a custom theme in Appearance, or a custom INI preset in the Builder.
 2. Open **Home  Community Workshop  Share**, choose the saved design and enter a public creator alias and description.
 3. Prepare the submission, review the exact JSON, copy it and open GitHub. Create an issue titled `Workshop: <design name>` and paste the JSON in a fenced code block. You may instead send the code to a moderator in the official Discord community.
-4. Do not include passwords, private information, executable files, game files, or other people's work without permission. A moderator must approve the design before it is listed.
+4. Do not include passwords, private information, executable files, game files, or other people's work without permission. Valid skin-collection JSON is checked and published automatically. All other design types and oversized attachments require moderator approval.
 
 ## Moderating submissions
 
@@ -47,4 +47,8 @@ The three `starter-*` entries are built-in examples provided by Arkitect, not su
 
 ## Complete skin collections (newer Arkitect versions)
 
-Users can capture applied colors in **Custom Skin Studio → Skin Collections → Capture all applied skins**, review omissions, save, and choose **Share to Workshop**. The resulting single submission has `kind: "collection"` and `data` containing a portable loadout (`name`, `skins`, optional `outfit`). Review the entire collection in Arkitect before approval. No image files, private paths or game packages are allowed. Add approved collection entries to `workshop/collections.json`, not `catalog.json`; older clients continue to read the original catalog. Collection entries are limited to 256 KiB and 100 skins, and their catalog uses version 1. IDs must be unique across both catalogs. Importing only saves a local collection; applying it is a separate user action.
+Users can capture applied colors in **Custom Skin Studio → Skin Collections → Capture all applied skins**, review omissions, save, and choose **Share to Workshop**. The resulting single submission has `kind: "collection"` and `data` containing a portable loadout (`name`, `skins`, optional `outfit`). Valid collection JSON in an issue is automatically checked against the portable schema and published. Moderators can still review or remove any collection. No image files, private paths or game packages are allowed. Automatic and manual collection approvals are written to `workshop/collections.json`, not `catalog.json`; older clients continue to read the original catalog. Collection entries are limited to 256 KiB and 100 skins, and their catalog uses version 1. IDs must be unique across both catalogs. Importing only saves a local collection; applying it is a separate user action.
+
+## Automatic collection publishing
+
+The GitHub Actions workflow `Publish Workshop collections` runs when a `Workshop:` issue is opened, edited or reopened. Paste the generated collection JSON directly in the issue description (maximum 65,536 characters); valid portable collections are inserted once, acknowledged and the issue closed. Invalid submissions receive an explanation and can be edited. The workflow retains the issue number and submitting GitHub account for moderation, permits up to five automatically published collections per account per UTC day, and never executes issue content or opens links or attachments. Other designs and oversized text-file submissions are still reviewed manually. Automatic format validation does not replace human moderation; maintainers can remove inappropriate submissions. Creator aliases are self-selected.
