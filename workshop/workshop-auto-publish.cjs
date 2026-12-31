@@ -40,7 +40,7 @@ async function publish() {
   const api = async (path, method = 'GET', body) => {
     const r = await fetch('https://api.github.com/repos/' + repo + path, {
       method, headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'Arkitect-Workshop' },
+        'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'Arkitect-Workshop', 'Content-Type': 'application/json' },
       ...(body === undefined ? {} : { body: JSON.stringify(body) })
     })
     if (!r.ok) { const e = new Error('GitHub API request failed (' + r.status + ').'); e.status = r.status; throw e }
@@ -115,5 +115,5 @@ async function publish() {
     return
   }
 }
-module.exports = { validateSubmission }
+module.exports = { validateSubmission, publish }
 if (require.main === module) publish().catch(e => { console.error(e.message); process.exitCode = 1 })
