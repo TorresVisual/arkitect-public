@@ -1,0 +1,28 @@
+name: Publish Workshop collections
+on:
+  issues:
+    types: [opened, edited, reopened]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  publish:
+    if: startsWith(github.event.issue.title, 'Workshop:') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    concurrency:
+      group: workshop-issue-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    steps:
+      - name: Validate and publish collection
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/arkitect-workshop"
+          cd "$RUNNER_TEMP/arkitect-workshop"
+          gh api --method GET "repos/$GITHUB_REPOSITORY/contents/workshop/workshop-collection-validator.cjs" -f ref="$GITHUB_SHA" --jq .content | base64 --decode > workshop-collection-validator.cjs
+          gh api --method GET "repos/$GITHUB_REPOSITORY/contents/workshop/workshop-auto-publish.cjs" -f ref="$GITHUB_SHA" --jq .content | base64 --decode > workshop-auto-publish.cjs
+          node workshop-auto-publish.cjs
