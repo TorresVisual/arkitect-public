@@ -1,4 +1,2130 @@
 {
   "version": 1,
-  "entries": [1]
+  "entries": [
+    {
+      "id": "design-5e5bba26-735a-4499-aeef-2e4ebf578ed7",
+      "title": "FTB Original",
+      "author": "FeelTheBeat",
+      "description": "",
+      "kind": "collection",
+      "data": {
+        "name": "FTB Original",
+        "skins": [
+          {
+            "name": "mek-standard",
+            "target": "mek-standard",
+            "design": {
+              "color": "#101018",
+              "accent": "#a61cff",
+              "highlight": "#ffbaff",
+              "neonColor": "#c431ff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-void-plasma-mek",
+              "tile": 1,
+              "neonIntensity": 85,
+              "alignToModel": true
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "6": {
+                "color": "#101018",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "8": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "9": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "10": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "12": {
+                "color": "#101018",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "14": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "15": {
+                "color": "#24dcff",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "16": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "18": {
+                "color": "#24dcff",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "20": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "21": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "22": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "armor-riot",
+            "target": "armor-riot",
+            "design": {
+              "color": "#101018",
+              "accent": "#a61cff",
+              "highlight": "#ffbaff",
+              "neonColor": "#c431ff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-void-plasma-armor",
+              "tile": 1,
+              "neonIntensity": 85,
+              "alignToModel": true
+            }
+          },
+          {
+            "name": "armor-tek",
+            "target": "armor-tek",
+            "design": {
+              "color": "#101018",
+              "accent": "#a61cff",
+              "highlight": "#ffbaff",
+              "neonColor": "#c431ff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-void-plasma-armor",
+              "tile": 1,
+              "neonIntensity": 85,
+              "alignToModel": true
+            }
+          },
+          {
+            "name": "armor-federation",
+            "target": "armor-federation",
+            "design": {
+              "color": "#101018",
+              "accent": "#a61cff",
+              "highlight": "#ffbaff",
+              "neonColor": "#c431ff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-void-plasma-armor",
+              "tile": 1,
+              "neonIntensity": 85,
+              "alignToModel": true
+            }
+          },
+          {
+            "name": "armor-flak",
+            "target": "armor-flak",
+            "design": {
+              "color": "#101018",
+              "accent": "#a61cff",
+              "highlight": "#ffbaff",
+              "neonColor": "#c431ff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-void-plasma-armor",
+              "tile": 1,
+              "neonIntensity": 85,
+              "alignToModel": true
+            }
+          },
+          {
+            "name": "tame-giga",
+            "target": "tame-giga",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-tek-rex",
+            "target": "tame-tek-rex",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-crystal-wyvern",
+            "target": "tame-crystal-wyvern",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "mining-drill",
+            "target": "mining-drill",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            }
+          },
+          {
+            "name": "tame-equus",
+            "target": "tame-equus",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-maewing",
+            "target": "tame-maewing",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-magmasaur",
+            "target": "tame-magmasaur",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-managarmr",
+            "target": "tame-managarmr",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-mantis",
+            "target": "tame-mantis",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-shadowmane",
+            "target": "tame-shadowmane",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-yutyrannus",
+            "target": "tame-yutyrannus",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-quetzal",
+            "target": "tame-quetzal",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-daeodon",
+            "target": "tame-daeodon",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-desmo",
+            "target": "tame-desmo",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#0c010e",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-mammoth",
+            "target": "tame-mammoth",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-tapejara",
+            "target": "tame-tapejara",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-tek-stego",
+            "target": "tame-tek-stego",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-therizinosaur",
+            "target": "tame-therizinosaur",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-thylacoleo",
+            "target": "tame-thylacoleo",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-triceratops",
+            "target": "tame-triceratops",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-woolly-rhino",
+            "target": "tame-woolly-rhino",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-wyvern-lightning",
+            "target": "tame-wyvern-lightning",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-wyvern-poison",
+            "target": "tame-wyvern-poison",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#c40ce9",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-stegosaurus",
+            "target": "tame-stegosaurus",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-snow-owl",
+            "target": "tame-snow-owl",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-rex",
+            "target": "tame-rex",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-paraceratherium",
+            "target": "tame-paraceratherium",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-megachelon",
+            "target": "tame-megachelon",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-carbonemys",
+            "target": "tame-carbonemys",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-bloodstalker",
+            "target": "tame-bloodstalker",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-arthropluera",
+            "target": "tame-arthropluera",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-andrewsarchus",
+            "target": "tame-andrewsarchus",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-pelagornis",
+            "target": "tame-pelagornis",
+            "design": {
+              "color": "#825015",
+              "accent": "#ffe49b",
+              "highlight": "#e5f7ff",
+              "neonColor": "#58eaff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "finish-polished",
+              "tile": 1,
+              "neonIntensity": 0,
+              "alignToModel": false
+            },
+            "regions": {
+              "0": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "tame-diplodocus",
+            "target": "tame-diplodocus",
+            "design": {
+              "color": "#1a0b10",
+              "accent": "#ed153b",
+              "highlight": "#ffe1df",
+              "neonColor": "#ff2349",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-crimson-pulse",
+              "tile": 1,
+              "neonIntensity": 76,
+              "alignToModel": true
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "1": {
+                "color": "#24dcff",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              },
+              "5": {
+                "color": "#000000",
+                "accent": "#ffe49b",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#58eaff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          },
+          {
+            "name": "mek-modules",
+            "target": "mek-modules",
+            "design": {
+              "color": "#101018",
+              "accent": "#a61cff",
+              "highlight": "#ffbaff",
+              "neonColor": "#c431ff",
+              "patternRotation": 0,
+              "patternIntensity": 100,
+              "pattern": "sig-void-plasma-mek",
+              "tile": 1,
+              "neonIntensity": 85,
+              "alignToModel": true
+            },
+            "regions": {
+              "0": {
+                "color": "#24dcff",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "2": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "3": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "4": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "8": {
+                "color": "#24dcff",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "9": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "10": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "14": {
+                "color": "#24dcff",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "15": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              },
+              "16": {
+                "color": "#000000",
+                "accent": "#a61cff",
+                "pattern": "solid",
+                "tile": 1,
+                "neonColor": "#c431ff",
+                "neonIntensity": 0
+              }
+            },
+            "regionMappingVersion": 1
+          }
+        ]
+      }
+    }
+  ]
 }
